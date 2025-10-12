@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "Eco-Friendly Water Bottle",
+    "price": 12.99,
+    "description": "A reusable stainless steel water bottle perfect for everyday hydration.",
+    "category": "Home & Kitchen",
+    "image": "http://example.com/images/water-bottle.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Wireless Bluetooth Headphones",
+    "price": 59.99,
+    "description": "Noise-cancelling over-ear headphones with 20-hour battery life.",
+    "category": "Electronics",
+    "image": "http://example.com/images/headphones.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Organic Cotton T-Shirt",
+    "price": 18.5,
+    "description": "Soft and breathable t-shirt made from 100% organic cotton.",
+    "category": "Apparel",
+    "image": "http://example.com/images/tshirt.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Portable Phone Charger",
+    "price": 25.0,
+    "description": "Compact power bank with fast charging and dual USB ports.",
+    "category": "Accessories",
+    "image": "http://example.com/images/charger.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Ceramic Coffee Mug",
+    "price": 9.75,
+    "description": "Stylish ceramic mug with a matte finish, ideal for hot beverages.",
+    "category": "Kitchenware",
+    "image": "http://example.com/images/mug.jpg"
+  }
+]

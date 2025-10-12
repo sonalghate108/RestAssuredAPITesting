@@ -1,0 +1,335 @@
+Request method:	POST
+Request URI:	https://fakestoreapi.com/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "title": "Eco-Friendly Water Bottle",
+    "price": 12.99,
+    "description": "Home & Kitchen",
+    "image": "A reusable stainless steel water bottle perfect for everyday hydration.",
+    "category": "http://example.com/images/water-bottle.jpg"
+}
+HTTP/1.1 201 Created
+Date: Sun, 12 Oct 2025 21:45:50 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 228
+Connection: keep-alive
+access-control-allow-origin: *
+etag: W/"e4-Y8VPauFIAeOzFD9djW+JP24fxwc"
+x-powered-by: Express
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=3j3o8KWBQ5AVZR1TcJo%2Fp%2F06LlDSh2TaaORqR7%2BlOnmWcJIZ466xs0nHNL7%2FDOHnJVyyq8JuHHl5yhiR1XzBe%2BeqSzA7hoc%2FhldJvPmKIYQ%3D"}]}
+Server: cloudflare
+CF-RAY: 98d9c959c93b385a-LHR
+alt-svc: h3=":443"; ma=86400
+
+{
+    "id": 21,
+    "title": "Eco-Friendly Water Bottle",
+    "price": 12.99,
+    "description": "Home & Kitchen",
+    "image": "A reusable stainless steel water bottle perfect for everyday hydration.",
+    "category": "http://example.com/images/water-bottle.jpg"
+}
+Request method:	DELETE
+Request URI:	https://fakestoreapi.com/products/21
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	id=21
+Headers:		Accept=*/*
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sun, 12 Oct 2025 21:45:50 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+access-control-allow-origin: *
+x-powered-by: Express
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=fqJTt0p6H0Uuy6cj%2FShkGTmeICmKT9o5fo2TPrBhfGvE0ryW5OsPWUlRy78xbbK3PDGw6og%2BwELEpH7a5TFYBBbpbiN3D3DV4TBrho87"}]}
+Content-Encoding: gzip
+Server: cloudflare
+CF-RAY: 98d9c95d1c5aef05-LHR
+alt-svc: h3=":443"; ma=86400
+Request method:	POST
+Request URI:	https://fakestoreapi.com/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "title": "Wireless Bluetooth Headphones",
+    "price": 59.99,
+    "description": "Electronics",
+    "image": "Noise-cancelling over-ear headphones with 20-hour battery life.",
+    "category": "http://example.com/images/headphones.jpg"
+}
+HTTP/1.1 201 Created
+Date: Sun, 12 Oct 2025 21:45:51 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 219
+Connection: keep-alive
+access-control-allow-origin: *
+etag: W/"db-g4yNkSwtlmaqFGC6Stqu9vp/KOY"
+x-powered-by: Express
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=tDhM3zZpZc%2Fx0A2OgdfKWrAJIGCz2g5pMM8rShFs66Zv1eOGlGgYmQlOCavJCPBzEi5042w%2F89%2Bu9gkFaeg%2BmcbmpepiRXqgKhVS01%2F35mk%3D"}]}
+Server: cloudflare
+CF-RAY: 98d9c95e0f7a0c3c-LHR
+alt-svc: h3=":443"; ma=86400
+
+{
+    "id": 21,
+    "title": "Wireless Bluetooth Headphones",
+    "price": 59.99,
+    "description": "Electronics",
+    "image": "Noise-cancelling over-ear headphones with 20-hour battery life.",
+    "category": "http://example.com/images/headphones.jpg"
+}
+Request method:	DELETE
+Request URI:	https://fakestoreapi.com/products/21
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	id=21
+Headers:		Accept=*/*
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sun, 12 Oct 2025 21:45:51 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+access-control-allow-origin: *
+x-powered-by: Express
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=lgVsyA5ucTo%2ByEJjYg%2FHNW0kcxZpCrUcBLXgU%2F3gIraVDxHnqjz8QOfNmgOLeeGmDxBrNnxhg2P%2BzVMg3Dg7hSkWQR9KTc1VKKwyx%2FqPL%2BY%3D"}]}
+Content-Encoding: gzip
+Server: cloudflare
+CF-RAY: 98d9c95e9a3c9550-LHR
+alt-svc: h3=":443"; ma=86400
+Request method:	POST
+Request URI:	https://fakestoreapi.com/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "title": "Organic Cotton T-Shirt",
+    "price": 18.5,
+    "description": "Apparel",
+    "image": "Soft and breathable t-shirt made from 100% organic cotton.",
+    "category": "http://example.com/images/tshirt.jpg"
+}
+HTTP/1.1 201 Created
+Date: Sun, 12 Oct 2025 21:45:51 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 198
+Connection: keep-alive
+access-control-allow-origin: *
+etag: W/"c6-4RxWG0IvksLrbYJMw83V/B5ba3E"
+x-powered-by: Express
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=y36AYKZmSD1lrfbOmp34fbxLV7dqfu500HoEbyLEHs%2FYaIuIcRWqxO1GmDy6XyXDIVjqja3rsVOiYXD2c3mzfyX5zkEH37CXMJKxZnRAi58%3D"}]}
+Server: cloudflare
+CF-RAY: 98d9c95efd273b56-LHR
+alt-svc: h3=":443"; ma=86400
+
+{
+    "id": 21,
+    "title": "Organic Cotton T-Shirt",
+    "price": 18.5,
+    "description": "Apparel",
+    "image": "Soft and breathable t-shirt made from 100% organic cotton.",
+    "category": "http://example.com/images/tshirt.jpg"
+}
+Request method:	DELETE
+Request URI:	https://fakestoreapi.com/products/21
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	id=21
+Headers:		Accept=*/*
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sun, 12 Oct 2025 21:45:51 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+access-control-allow-origin: *
+x-powered-by: Express
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=j1SRBSIHijaWGjM%2BfwAhOHSZsJJ%2BNpgMVlIp2spuGb5%2FYd8z7eJBxmsf4eQHEREMvm%2BdppGi9XDL5muUSG88TzMWzc9Ysz9eRg3oWHp2QG0%3D"}]}
+Content-Encoding: gzip
+Server: cloudflare
+CF-RAY: 98d9c95f7a584149-LHR
+alt-svc: h3=":443"; ma=86400
+Request method:	POST
+Request URI:	https://fakestoreapi.com/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "title": "Portable Phone Charger",
+    "price": 25.0,
+    "description": "Accessories",
+    "image": "Compact power bank with fast charging and dual USB ports.",
+    "category": "http://example.com/images/charger.jpg"
+}
+HTTP/1.1 201 Created
+Date: Sun, 12 Oct 2025 21:45:51 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 200
+Connection: keep-alive
+access-control-allow-origin: *
+etag: W/"c8-PFnnTN0ZvP0LjumwtZ5IW1Wn+HE"
+x-powered-by: Express
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=DPuYtcfOc%2BHznnL2rcmZMyYu0Fmq5FXN59FR%2FK2xuaRE2au0GWnqCjZcdV3GLTzA63aDJuYj4%2BfzxuAEv923IZHja%2FxCV8T7bof2FDpNH7w%3D"}]}
+Server: cloudflare
+CF-RAY: 98d9c9603fed86bf-LHR
+alt-svc: h3=":443"; ma=86400
+
+{
+    "id": 21,
+    "title": "Portable Phone Charger",
+    "price": 25,
+    "description": "Accessories",
+    "image": "Compact power bank with fast charging and dual USB ports.",
+    "category": "http://example.com/images/charger.jpg"
+}
+Request method:	DELETE
+Request URI:	https://fakestoreapi.com/products/21
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	id=21
+Headers:		Accept=*/*
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sun, 12 Oct 2025 21:45:51 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+access-control-allow-origin: *
+x-powered-by: Express
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=JOOlmRdXitkdeawiDF%2FLWWEtzRfMvDZR78d0P4yLnAqi4bnBC9c8pCP%2BUWMkMbWaVvJRfIDTaqSTK%2B6MgpQhs9aYvqL1bZllRGcwwDA7sE0%3D"}]}
+Content-Encoding: gzip
+Server: cloudflare
+CF-RAY: 98d9c960b9277058-LHR
+alt-svc: h3=":443"; ma=86400
+Request method:	POST
+Request URI:	https://fakestoreapi.com/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "title": "Ceramic Coffee Mug",
+    "price": 9.75,
+    "description": "Kitchenware",
+    "image": "Stylish ceramic mug with a matte finish, ideal for hot beverages.",
+    "category": "http://example.com/images/mug.jpg"
+}
+HTTP/1.1 201 Created
+Date: Sun, 12 Oct 2025 21:45:51 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 202
+Connection: keep-alive
+access-control-allow-origin: *
+etag: W/"ca-1vaAnXZSG8g4/MHuiYNYljWPelo"
+x-powered-by: Express
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=vJOmFOPW7bXoOYcVEz3%2FJniqGfQuWor4qrUtMzvRJezoJyM0vmjGlh3xxe0z93TFxDrt%2BAOHYKLztz3G5gf0%2F2L32TWOiv4LAVeptzBqfkc%3D"}]}
+Server: cloudflare
+CF-RAY: 98d9c96119ed633d-LHR
+alt-svc: h3=":443"; ma=86400
+
+{
+    "id": 21,
+    "title": "Ceramic Coffee Mug",
+    "price": 9.75,
+    "description": "Kitchenware",
+    "image": "Stylish ceramic mug with a matte finish, ideal for hot beverages.",
+    "category": "http://example.com/images/mug.jpg"
+}
+Request method:	DELETE
+Request URI:	https://fakestoreapi.com/products/21
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	id=21
+Headers:		Accept=*/*
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sun, 12 Oct 2025 21:45:51 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+access-control-allow-origin: *
+x-powered-by: Express
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=IcOPJ5OXpLXfjWrQNJASzfWFDyjD24I%2BpKtzXGw5VvpGmVthkrvUIuFux7w5a7klqpM9NujjKc6AMjLR774N8g5tr%2FjbWfPsUMfCusyj%2BCw%3D"}]}
+Content-Encoding: gzip
+Server: cloudflare
+CF-RAY: 98d9c9619b3c06aa-LHR
+alt-svc: h3=":443"; ma=86400

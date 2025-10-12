@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="utilities.ExtentReporter"/>
+  </listeners>
+  <test thread-count="2" parallel="tests" name="Product Test(failed)">
+    <classes>
+      <class name="testcases.ProductTest">
+        <methods>
+          <include name="testAddNewProduct"/>
+          <include name="testProductById"/>
+          <include name="setup"/>
+          <include name="testDeleteProduct"/>
+          <include name="testUpdateProduct"/>
+          <include name="testGetAllProducts"/>
+        </methods>
+      </class> <!-- testcases.ProductTest -->
+      <class name="testcases.ProductDataDrivenTest">
+        <methods>
+          <include name="setup"/>
+          <include name="testAddNewProduct" invocation-numbers="0 1 2 3 4"/>
+        </methods>
+      </class> <!-- testcases.ProductDataDrivenTest -->
+    </classes>
+  </test> <!-- Product Test(failed) -->
+  <test thread-count="2" parallel="tests" name="User Test(failed)">
+    <classes>
+      <class name="testcases.UserTest">
+        <methods>
+          <include name="setup"/>
+          <include name="testGetLimitedUsers"/>
+          <include name="testUpdateUser"/>
+          <include name="testCreateNewUser"/>
+          <include name="testGetAllUsers"/>
+          <include name="testDeleteUser"/>
+          <include name="testGetUserById"/>
+        </methods>
+      </class> <!-- testcases.UserTest -->
+    </classes>
+  </test> <!-- User Test(failed) -->
+  <test thread-count="2" parallel="tests" name="Cart Test(failed)">
+    <classes>
+      <class name="testcases.CartTest">
+        <methods>
+          <include name="setup"/>
+          <include name="testCreateCart"/>
+          <include name="testDeleteCart"/>
+        </methods>
+      </class> <!-- testcases.CartTest -->
+    </classes>
+  </test> <!-- Cart Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
