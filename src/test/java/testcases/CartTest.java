@@ -1,21 +1,14 @@
 package testcases;
 
 import static io.restassured.RestAssured.given;
-import static org.hamcrest.MatcherAssert.assertThat;
 import static org.hamcrest.Matchers.equalTo;
-import static org.hamcrest.Matchers.everyItem;
 import static org.hamcrest.Matchers.greaterThan;
-import static org.hamcrest.Matchers.is;
-import static org.hamcrest.Matchers.lessThanOrEqualTo;
 import static org.hamcrest.Matchers.notNullValue;
 
-import java.util.List;
 
-import org.testng.ITestContext;
 import org.testng.annotations.Test;
 
 import io.restassured.http.ContentType;
-import io.restassured.response.Response;
 import payloads.Payloads;
 import pojo.Cart;
 import routes.Routes;
@@ -24,7 +17,7 @@ import routes.Routes;
 
 public class CartTest extends BaseClass{
 	
-	//@Test
+	@Test
     public void testGetAllCarts() {
         given()
             .when()
@@ -35,7 +28,7 @@ public class CartTest extends BaseClass{
                 .body("size()", greaterThan(0)); 
     }
 	
-	//@Test
+	@Test
 	 public void testGetCartById() {
     	int cartid = configReader.getIntProperty("cartId");
         given()
@@ -53,9 +46,7 @@ public class CartTest extends BaseClass{
        
     	int userid = configReader.getIntProperty("userId");
     	Cart newCart=Payloads.cartPayload(userid); 
-    	
-    	
-    		given()
+     		given()
     			.contentType(ContentType.JSON)
     			.body(newCart)
             .when()
@@ -67,7 +58,7 @@ public class CartTest extends BaseClass{
     			.body("products.size()", greaterThan(0));
           }
 
-    //@Test
+    @Test
     public void testUpdateCart() {
         
     	int userid = configReader.getIntProperty("userId");

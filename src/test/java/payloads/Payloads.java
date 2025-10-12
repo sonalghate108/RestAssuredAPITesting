@@ -68,5 +68,4 @@ public class Payloads {
 		return new Cart(userid,new Date(),product);
 	}
 	
-	//login
 }

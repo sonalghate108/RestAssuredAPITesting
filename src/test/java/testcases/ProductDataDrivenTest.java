@@ -2,11 +2,8 @@ package testcases;
 import static io.restassured.RestAssured.given;
 import static org.hamcrest.Matchers.equalTo;
 import static org.hamcrest.Matchers.notNullValue;
-
 import java.util.Map;
-
 import org.testng.annotations.Test;
-
 import io.restassured.http.ContentType;
 import pojo.Product;
 import routes.Routes;
@@ -40,10 +37,11 @@ public class ProductDataDrivenTest extends BaseClass{
 		System.out.println(proid);
 		
 		given()
-		.pathParam("id", proid)
-	.when()
-		.delete(Routes.DELETE_PRODUCTS)
-	.then()
-		.statusCode(200);
+			.pathParam("id", proid)
+		.when()
+			.delete(Routes.DELETE_PRODUCTS)
+		.then()
+			.log().all()
+			.statusCode(200);
 	}
 }

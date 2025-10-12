@@ -1,24 +1,12 @@
 package testcases;
 
 import org.testng.annotations.Test;
-
 import routes.Routes;
-
 import static io.restassured.RestAssured.given;
-import static org.hamcrest.Matcher.*;
-import static org.hamcrest.MatcherAssert.assertThat;
 import pojo.Product;
-import routes.Routes;
 import io.restassured.http.ContentType;
-import io.restassured.response.Response;
 import payloads.Payloads;
-
-import org.testng.ITestContext;
-import org.testng.annotations.Test;
-import static io.restassured.RestAssured.given;
 import static org.hamcrest.Matchers.*;
-import static org.hamcrest.MatcherAssert.assertThat;
-import java.util.List;
 
 public class ProductTest extends BaseClass{
 
@@ -29,8 +17,8 @@ public class ProductTest extends BaseClass{
 			.get(Routes.GET_ALL_PRODUCTS)
 		.then()
 			.statusCode(200).body("size()", greaterThan(0));
-		//.log().body();
-		//extract()		.response().body();
+			//.log().body();
+		
 	}
 	
 	//get product by id

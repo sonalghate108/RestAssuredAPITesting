@@ -1,5 +1,5 @@
 Request method:	POST
-Request URI:	https://fakestoreapi.com/products
+Request URI:	https://fakestoreapi.com/users
 Proxy:			<none>
 Request params:	<none>
 Query params:	<none>
@@ -11,325 +11,528 @@ Cookies:		<none>
 Multiparts:		<none>
 Body:
 {
-    "title": "Eco-Friendly Water Bottle",
-    "price": 12.99,
-    "description": "Home & Kitchen",
-    "image": "A reusable stainless steel water bottle perfect for everyday hydration.",
-    "category": "http://example.com/images/water-bottle.jpg"
+    "email": "rosanna.dibbert@yahoo.com",
+    "username": "dannielle.wisozk",
+    "password": "scex9m8bw67vvvb",
+    "name": {
+        "firstname": "Leisa",
+        "lastname": "Parker"
+    },
+    "address": {
+        "city": "Shieldsport",
+        "street": "Boyle Radial",
+        "number": 51,
+        "zipcode": "17851",
+        "geolocation": {
+            "lat": "-84.355208",
+            "lng": "167.77837"
+        }
+    },
+    "phone": "(273) 592-2708"
 }
 HTTP/1.1 201 Created
-Date: Sun, 12 Oct 2025 21:45:50 GMT
+Date: Sun, 12 Oct 2025 22:18:25 GMT
 Content-Type: application/json; charset=utf-8
-Content-Length: 228
+Content-Length: 8
 Connection: keep-alive
 access-control-allow-origin: *
-etag: W/"e4-Y8VPauFIAeOzFD9djW+JP24fxwc"
+etag: W/"8-h5EdGu1QmHe4OkjsU292jNzSLfE"
 x-powered-by: Express
 cf-cache-status: DYNAMIC
 Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=3j3o8KWBQ5AVZR1TcJo%2Fp%2F06LlDSh2TaaORqR7%2BlOnmWcJIZ466xs0nHNL7%2FDOHnJVyyq8JuHHl5yhiR1XzBe%2BeqSzA7hoc%2FhldJvPmKIYQ%3D"}]}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=idSTns9vZkyN9X9c9j4R2aBIFDrLZVa47boQVvVgFiMguYSsGK5vaKW%2F5e%2BjOkiB4LneZ3tJEZ%2BuGrJD8s2V4VoG%2B9jTWv0eUS6VGv%2FI044%3D"}]}
 Server: cloudflare
-CF-RAY: 98d9c959c93b385a-LHR
+CF-RAY: 98d9f912bb0c5882-LHR
 alt-svc: h3=":443"; ma=86400
 
 {
-    "id": 21,
-    "title": "Eco-Friendly Water Bottle",
-    "price": 12.99,
-    "description": "Home & Kitchen",
-    "image": "A reusable stainless steel water bottle perfect for everyday hydration.",
-    "category": "http://example.com/images/water-bottle.jpg"
+    "id": 1
 }
 Request method:	DELETE
-Request URI:	https://fakestoreapi.com/products/21
+Request URI:	https://fakestoreapi.com/users/1
 Proxy:			<none>
 Request params:	<none>
 Query params:	<none>
 Form params:	<none>
-Path params:	id=21
+Path params:	id=1
 Headers:		Accept=*/*
 Cookies:		<none>
 Multiparts:		<none>
 Body:			<none>
 HTTP/1.1 200 OK
-Date: Sun, 12 Oct 2025 21:45:50 GMT
+Date: Sun, 12 Oct 2025 22:18:26 GMT
 Content-Type: application/json; charset=utf-8
 Transfer-Encoding: chunked
 Connection: keep-alive
 access-control-allow-origin: *
+etag: W/"120-HNMhv14aQeBJetA9fBvavCZ+gdk"
 x-powered-by: Express
 cf-cache-status: DYNAMIC
 Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=fqJTt0p6H0Uuy6cj%2FShkGTmeICmKT9o5fo2TPrBhfGvE0ryW5OsPWUlRy78xbbK3PDGw6og%2BwELEpH7a5TFYBBbpbiN3D3DV4TBrho87"}]}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=%2BykixxCvSuVoUD0o21Jn7Nb1Lz%2BmnGbKa5BDag5%2FJoZWT8pPceUd5zdH3dEBi7VMMKEeUUJywAjWU7cwRjBEehkQFUB7Le1kYvPsAnFI"}]}
 Content-Encoding: gzip
 Server: cloudflare
-CF-RAY: 98d9c95d1c5aef05-LHR
+CF-RAY: 98d9f9186e41ed12-LHR
 alt-svc: h3=":443"; ma=86400
-Request method:	POST
-Request URI:	https://fakestoreapi.com/products
+
+{
+    "address": {
+        "geolocation": {
+            "lat": "-37.3159",
+            "long": "81.1496"
+        },
+        "city": "kilcoole",
+        "street": "new road",
+        "number": 7682,
+        "zipcode": "12926-3874"
+    },
+    "id": 1,
+    "email": "john@gmail.com",
+    "username": "johnd",
+    "password": "m38rmF$",
+    "name": {
+        "firstname": "john",
+        "lastname": "doe"
+    },
+    "phone": "1-570-236-7033",
+    "__v": 0
+}
+Request method:	GET
+Request URI:	https://fakestoreapi.com/users
 Proxy:			<none>
 Request params:	<none>
 Query params:	<none>
 Form params:	<none>
 Path params:	<none>
 Headers:		Accept=*/*
-				Content-Type=application/json
 Cookies:		<none>
 Multiparts:		<none>
-Body:
-{
-    "title": "Wireless Bluetooth Headphones",
-    "price": 59.99,
-    "description": "Electronics",
-    "image": "Noise-cancelling over-ear headphones with 20-hour battery life.",
-    "category": "http://example.com/images/headphones.jpg"
-}
-HTTP/1.1 201 Created
-Date: Sun, 12 Oct 2025 21:45:51 GMT
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sun, 12 Oct 2025 22:18:26 GMT
 Content-Type: application/json; charset=utf-8
-Content-Length: 219
+Transfer-Encoding: chunked
 Connection: keep-alive
 access-control-allow-origin: *
-etag: W/"db-g4yNkSwtlmaqFGC6Stqu9vp/KOY"
+etag: W/"bae-Vi0JNVg0EAD6LcGk4v18ASK0bgA"
 x-powered-by: Express
 cf-cache-status: DYNAMIC
 Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=tDhM3zZpZc%2Fx0A2OgdfKWrAJIGCz2g5pMM8rShFs66Zv1eOGlGgYmQlOCavJCPBzEi5042w%2F89%2Bu9gkFaeg%2BmcbmpepiRXqgKhVS01%2F35mk%3D"}]}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=kMTpkboX1XXnhvZlu030IyiRWWrAe6O%2F2R%2BXtx4sPm%2FDHL6v8erbAOIn6%2BC1QdPOet4CdBVsNSDsgSC0XpUoLG07qeH8Jxny1bY04K9m"}]}
+Content-Encoding: gzip
 Server: cloudflare
-CF-RAY: 98d9c95e0f7a0c3c-LHR
+CF-RAY: 98d9f9199cb948ad-LHR
 alt-svc: h3=":443"; ma=86400
 
-{
-    "id": 21,
-    "title": "Wireless Bluetooth Headphones",
-    "price": 59.99,
-    "description": "Electronics",
-    "image": "Noise-cancelling over-ear headphones with 20-hour battery life.",
-    "category": "http://example.com/images/headphones.jpg"
-}
-Request method:	DELETE
-Request URI:	https://fakestoreapi.com/products/21
+[
+    {
+        "address": {
+            "geolocation": {
+                "lat": "-37.3159",
+                "long": "81.1496"
+            },
+            "city": "kilcoole",
+            "street": "new road",
+            "number": 7682,
+            "zipcode": "12926-3874"
+        },
+        "id": 1,
+        "email": "john@gmail.com",
+        "username": "johnd",
+        "password": "m38rmF$",
+        "name": {
+            "firstname": "john",
+            "lastname": "doe"
+        },
+        "phone": "1-570-236-7033",
+        "__v": 0
+    },
+    {
+        "address": {
+            "geolocation": {
+                "lat": "-37.3159",
+                "long": "81.1496"
+            },
+            "city": "kilcoole",
+            "street": "Lovers Ln",
+            "number": 7267,
+            "zipcode": "12926-3874"
+        },
+        "id": 2,
+        "email": "morrison@gmail.com",
+        "username": "mor_2314",
+        "password": "83r5^_",
+        "name": {
+            "firstname": "david",
+            "lastname": "morrison"
+        },
+        "phone": "1-570-236-7033",
+        "__v": 0
+    },
+    {
+        "address": {
+            "geolocation": {
+                "lat": "40.3467",
+                "long": "-30.1310"
+            },
+            "city": "Cullman",
+            "street": "Frances Ct",
+            "number": 86,
+            "zipcode": "29567-1452"
+        },
+        "id": 3,
+        "email": "kevin@gmail.com",
+        "username": "kevinryan",
+        "password": "kev02937@",
+        "name": {
+            "firstname": "kevin",
+            "lastname": "ryan"
+        },
+        "phone": "1-567-094-1345",
+        "__v": 0
+    },
+    {
+        "address": {
+            "geolocation": {
+                "lat": "50.3467",
+                "long": "-20.1310"
+            },
+            "city": "San Antonio",
+            "street": "Hunters Creek Dr",
+            "number": 6454,
+            "zipcode": "98234-1734"
+        },
+        "id": 4,
+        "email": "don@gmail.com",
+        "username": "donero",
+        "password": "ewedon",
+        "name": {
+            "firstname": "don",
+            "lastname": "romer"
+        },
+        "phone": "1-765-789-6734",
+        "__v": 0
+    },
+    {
+        "address": {
+            "geolocation": {
+                "lat": "40.3467",
+                "long": "-40.1310"
+            },
+            "city": "san Antonio",
+            "street": "adams St",
+            "number": 245,
+            "zipcode": "80796-1234"
+        },
+        "id": 5,
+        "email": "derek@gmail.com",
+        "username": "derek",
+        "password": "jklg*_56",
+        "name": {
+            "firstname": "derek",
+            "lastname": "powell"
+        },
+        "phone": "1-956-001-1945",
+        "__v": 0
+    },
+    {
+        "address": {
+            "geolocation": {
+                "lat": "20.1677",
+                "long": "-10.6789"
+            },
+            "city": "el paso",
+            "street": "prospect st",
+            "number": 124,
+            "zipcode": "12346-0456"
+        },
+        "id": 6,
+        "email": "david_r@gmail.com",
+        "username": "david_r",
+        "password": "3478*#54",
+        "name": {
+            "firstname": "david",
+            "lastname": "russell"
+        },
+        "phone": "1-678-345-9856",
+        "__v": 0
+    },
+    {
+        "address": {
+            "geolocation": {
+                "lat": "10.3456",
+                "long": "20.6419"
+            },
+            "city": "fresno",
+            "street": "saddle st",
+            "number": 1342,
+            "zipcode": "96378-0245"
+        },
+        "id": 7,
+        "email": "miriam@gmail.com",
+        "username": "snyder",
+        "password": "f238&@*$",
+        "name": {
+            "firstname": "miriam",
+            "lastname": "snyder"
+        },
+        "phone": "1-123-943-0563",
+        "__v": 0
+    },
+    {
+        "address": {
+            "geolocation": {
+                "lat": "50.3456",
+                "long": "10.6419"
+            },
+            "city": "mesa",
+            "street": "vally view ln",
+            "number": 1342,
+            "zipcode": "96378-0245"
+        },
+        "id": 8,
+        "email": "william@gmail.com",
+        "username": "hopkins",
+        "password": "William56$hj",
+        "name": {
+            "firstname": "william",
+            "lastname": "hopkins"
+        },
+        "phone": "1-478-001-0890",
+        "__v": 0
+    },
+    {
+        "address": {
+            "geolocation": {
+                "lat": "40.12456",
+                "long": "20.5419"
+            },
+            "city": "miami",
+            "street": "avondale ave",
+            "number": 345,
+            "zipcode": "96378-0245"
+        },
+        "id": 9,
+        "email": "kate@gmail.com",
+        "username": "kate_h",
+        "password": "kfejk@*_",
+        "name": {
+            "firstname": "kate",
+            "lastname": "hale"
+        },
+        "phone": "1-678-456-1934",
+        "__v": 0
+    },
+    {
+        "address": {
+            "geolocation": {
+                "lat": "30.24788",
+                "long": "-20.545419"
+            },
+            "city": "fort wayne",
+            "street": "oak lawn ave",
+            "number": 526,
+            "zipcode": "10256-4532"
+        },
+        "id": 10,
+        "email": "jimmie@gmail.com",
+        "username": "jimmie_k",
+        "password": "klein*#%*",
+        "name": {
+            "firstname": "jimmie",
+            "lastname": "klein"
+        },
+        "phone": "1-104-001-4567",
+        "__v": 0
+    }
+]
+Request method:	GET
+Request URI:	https://fakestoreapi.com/users?limit=2
 Proxy:			<none>
 Request params:	<none>
 Query params:	<none>
 Form params:	<none>
-Path params:	id=21
+Path params:	limit=2
 Headers:		Accept=*/*
 Cookies:		<none>
 Multiparts:		<none>
 Body:			<none>
 HTTP/1.1 200 OK
-Date: Sun, 12 Oct 2025 21:45:51 GMT
+Date: Sun, 12 Oct 2025 22:18:26 GMT
 Content-Type: application/json; charset=utf-8
 Transfer-Encoding: chunked
 Connection: keep-alive
 access-control-allow-origin: *
+etag: W/"250-MyBA/xYM6W8nbhnGVYKtPMUhGwg"
 x-powered-by: Express
 cf-cache-status: DYNAMIC
 Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=lgVsyA5ucTo%2ByEJjYg%2FHNW0kcxZpCrUcBLXgU%2F3gIraVDxHnqjz8QOfNmgOLeeGmDxBrNnxhg2P%2BzVMg3Dg7hSkWQR9KTc1VKKwyx%2FqPL%2BY%3D"}]}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=qdP5t9klNZOmfTrF9hKWwFZKmrhFyT6s%2FVP%2BC%2B6b8RBSejSqR3tHN3q3rrn7yaGQEUZkmGONwy8CsKMzqkTxYFoXCscqbYBTMywsCgDn"}]}
 Content-Encoding: gzip
 Server: cloudflare
-CF-RAY: 98d9c95e9a3c9550-LHR
+CF-RAY: 98d9f91b1c5bef56-LHR
 alt-svc: h3=":443"; ma=86400
-Request method:	POST
-Request URI:	https://fakestoreapi.com/products
+
+[
+    {
+        "address": {
+            "geolocation": {
+                "lat": "-37.3159",
+                "long": "81.1496"
+            },
+            "city": "kilcoole",
+            "street": "new road",
+            "number": 7682,
+            "zipcode": "12926-3874"
+        },
+        "id": 1,
+        "email": "john@gmail.com",
+        "username": "johnd",
+        "password": "m38rmF$",
+        "name": {
+            "firstname": "john",
+            "lastname": "doe"
+        },
+        "phone": "1-570-236-7033",
+        "__v": 0
+    },
+    {
+        "address": {
+            "geolocation": {
+                "lat": "-37.3159",
+                "long": "81.1496"
+            },
+            "city": "kilcoole",
+            "street": "Lovers Ln",
+            "number": 7267,
+            "zipcode": "12926-3874"
+        },
+        "id": 2,
+        "email": "morrison@gmail.com",
+        "username": "mor_2314",
+        "password": "83r5^_",
+        "name": {
+            "firstname": "david",
+            "lastname": "morrison"
+        },
+        "phone": "1-570-236-7033",
+        "__v": 0
+    }
+]
+Request method:	GET
+Request URI:	https://fakestoreapi.com/users/1
 Proxy:			<none>
 Request params:	<none>
 Query params:	<none>
 Form params:	<none>
-Path params:	<none>
+Path params:	id=1
+Headers:		Accept=*/*
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sun, 12 Oct 2025 22:18:26 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+access-control-allow-origin: *
+etag: W/"120-HNMhv14aQeBJetA9fBvavCZ+gdk"
+x-powered-by: Express
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=uJpJbLhxbQJL9UTwI%2Fy2NXrPd7mAZtConb3mq9GAirkWXDqRUNKSL9DarMZcXVia8dPk6afQauq3krc0736OtYd8dJDm1clVBCdYjTSyQNo%3D"}]}
+Content-Encoding: gzip
+Server: cloudflare
+CF-RAY: 98d9f91c5e02d8b6-LHR
+alt-svc: h3=":443"; ma=86400
+
+{
+    "address": {
+        "geolocation": {
+            "lat": "-37.3159",
+            "long": "81.1496"
+        },
+        "city": "kilcoole",
+        "street": "new road",
+        "number": 7682,
+        "zipcode": "12926-3874"
+    },
+    "id": 1,
+    "email": "john@gmail.com",
+    "username": "johnd",
+    "password": "m38rmF$",
+    "name": {
+        "firstname": "john",
+        "lastname": "doe"
+    },
+    "phone": "1-570-236-7033",
+    "__v": 0
+}
+Request method:	PUT
+Request URI:	https://fakestoreapi.com/users/1
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	id=1
 Headers:		Accept=*/*
 				Content-Type=application/json
 Cookies:		<none>
 Multiparts:		<none>
 Body:
 {
-    "title": "Organic Cotton T-Shirt",
-    "price": 18.5,
-    "description": "Apparel",
-    "image": "Soft and breathable t-shirt made from 100% organic cotton.",
-    "category": "http://example.com/images/tshirt.jpg"
+    "email": "bradley.yundt@hotmail.com",
+    "username": "birgit.nitzsche",
+    "password": "b1yutaexcqb",
+    "name": {
+        "firstname": "Vonnie",
+        "lastname": "Shields"
+    },
+    "address": {
+        "city": "Kieshahaven",
+        "street": "Jerome Roads",
+        "number": 9,
+        "zipcode": "36503",
+        "geolocation": {
+            "lat": "-35.997110",
+            "lng": "149.72140"
+        }
+    },
+    "phone": "(355) 382-3829"
 }
-HTTP/1.1 201 Created
-Date: Sun, 12 Oct 2025 21:45:51 GMT
-Content-Type: application/json; charset=utf-8
-Content-Length: 198
-Connection: keep-alive
-access-control-allow-origin: *
-etag: W/"c6-4RxWG0IvksLrbYJMw83V/B5ba3E"
-x-powered-by: Express
-cf-cache-status: DYNAMIC
-Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=y36AYKZmSD1lrfbOmp34fbxLV7dqfu500HoEbyLEHs%2FYaIuIcRWqxO1GmDy6XyXDIVjqja3rsVOiYXD2c3mzfyX5zkEH37CXMJKxZnRAi58%3D"}]}
-Server: cloudflare
-CF-RAY: 98d9c95efd273b56-LHR
-alt-svc: h3=":443"; ma=86400
-
-{
-    "id": 21,
-    "title": "Organic Cotton T-Shirt",
-    "price": 18.5,
-    "description": "Apparel",
-    "image": "Soft and breathable t-shirt made from 100% organic cotton.",
-    "category": "http://example.com/images/tshirt.jpg"
-}
-Request method:	DELETE
-Request URI:	https://fakestoreapi.com/products/21
-Proxy:			<none>
-Request params:	<none>
-Query params:	<none>
-Form params:	<none>
-Path params:	id=21
-Headers:		Accept=*/*
-Cookies:		<none>
-Multiparts:		<none>
-Body:			<none>
 HTTP/1.1 200 OK
-Date: Sun, 12 Oct 2025 21:45:51 GMT
+Date: Sun, 12 Oct 2025 22:18:26 GMT
 Content-Type: application/json; charset=utf-8
 Transfer-Encoding: chunked
 Connection: keep-alive
 access-control-allow-origin: *
+etag: W/"132-Fw4uNbU2mGWTX6Y16ljg9shJPog"
 x-powered-by: Express
 cf-cache-status: DYNAMIC
 Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=j1SRBSIHijaWGjM%2BfwAhOHSZsJJ%2BNpgMVlIp2spuGb5%2FYd8z7eJBxmsf4eQHEREMvm%2BdppGi9XDL5muUSG88TzMWzc9Ysz9eRg3oWHp2QG0%3D"}]}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Ykuyn1DZD0aVqsBzeom7dAwf8xD0jcZTvT8DQDTXxAg71Ajl0ceTfnI56ebtMYMI61BqrZx49mPhR3bzGANG90NfEoVUonIktraWl0s6"}]}
 Content-Encoding: gzip
 Server: cloudflare
-CF-RAY: 98d9c95f7a584149-LHR
-alt-svc: h3=":443"; ma=86400
-Request method:	POST
-Request URI:	https://fakestoreapi.com/products
-Proxy:			<none>
-Request params:	<none>
-Query params:	<none>
-Form params:	<none>
-Path params:	<none>
-Headers:		Accept=*/*
-				Content-Type=application/json
-Cookies:		<none>
-Multiparts:		<none>
-Body:
-{
-    "title": "Portable Phone Charger",
-    "price": 25.0,
-    "description": "Accessories",
-    "image": "Compact power bank with fast charging and dual USB ports.",
-    "category": "http://example.com/images/charger.jpg"
-}
-HTTP/1.1 201 Created
-Date: Sun, 12 Oct 2025 21:45:51 GMT
-Content-Type: application/json; charset=utf-8
-Content-Length: 200
-Connection: keep-alive
-access-control-allow-origin: *
-etag: W/"c8-PFnnTN0ZvP0LjumwtZ5IW1Wn+HE"
-x-powered-by: Express
-cf-cache-status: DYNAMIC
-Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=DPuYtcfOc%2BHznnL2rcmZMyYu0Fmq5FXN59FR%2FK2xuaRE2au0GWnqCjZcdV3GLTzA63aDJuYj4%2BfzxuAEv923IZHja%2FxCV8T7bof2FDpNH7w%3D"}]}
-Server: cloudflare
-CF-RAY: 98d9c9603fed86bf-LHR
+CF-RAY: 98d9f91d8879f653-LHR
 alt-svc: h3=":443"; ma=86400
 
 {
-    "id": 21,
-    "title": "Portable Phone Charger",
-    "price": 25,
-    "description": "Accessories",
-    "image": "Compact power bank with fast charging and dual USB ports.",
-    "category": "http://example.com/images/charger.jpg"
+    "email": "bradley.yundt@hotmail.com",
+    "username": "birgit.nitzsche",
+    "password": "b1yutaexcqb",
+    "name": {
+        "firstname": "Vonnie",
+        "lastname": "Shields"
+    },
+    "address": {
+        "city": "Kieshahaven",
+        "street": "Jerome Roads",
+        "number": 9,
+        "zipcode": "36503",
+        "geolocation": {
+            "lat": "-35.997110",
+            "lng": "149.72140"
+        }
+    },
+    "phone": "(355) 382-3829"
 }
-Request method:	DELETE
-Request URI:	https://fakestoreapi.com/products/21
-Proxy:			<none>
-Request params:	<none>
-Query params:	<none>
-Form params:	<none>
-Path params:	id=21
-Headers:		Accept=*/*
-Cookies:		<none>
-Multiparts:		<none>
-Body:			<none>
-HTTP/1.1 200 OK
-Date: Sun, 12 Oct 2025 21:45:51 GMT
-Content-Type: application/json; charset=utf-8
-Transfer-Encoding: chunked
-Connection: keep-alive
-access-control-allow-origin: *
-x-powered-by: Express
-cf-cache-status: DYNAMIC
-Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=JOOlmRdXitkdeawiDF%2FLWWEtzRfMvDZR78d0P4yLnAqi4bnBC9c8pCP%2BUWMkMbWaVvJRfIDTaqSTK%2B6MgpQhs9aYvqL1bZllRGcwwDA7sE0%3D"}]}
-Content-Encoding: gzip
-Server: cloudflare
-CF-RAY: 98d9c960b9277058-LHR
-alt-svc: h3=":443"; ma=86400
-Request method:	POST
-Request URI:	https://fakestoreapi.com/products
-Proxy:			<none>
-Request params:	<none>
-Query params:	<none>
-Form params:	<none>
-Path params:	<none>
-Headers:		Accept=*/*
-				Content-Type=application/json
-Cookies:		<none>
-Multiparts:		<none>
-Body:
-{
-    "title": "Ceramic Coffee Mug",
-    "price": 9.75,
-    "description": "Kitchenware",
-    "image": "Stylish ceramic mug with a matte finish, ideal for hot beverages.",
-    "category": "http://example.com/images/mug.jpg"
-}
-HTTP/1.1 201 Created
-Date: Sun, 12 Oct 2025 21:45:51 GMT
-Content-Type: application/json; charset=utf-8
-Content-Length: 202
-Connection: keep-alive
-access-control-allow-origin: *
-etag: W/"ca-1vaAnXZSG8g4/MHuiYNYljWPelo"
-x-powered-by: Express
-cf-cache-status: DYNAMIC
-Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=vJOmFOPW7bXoOYcVEz3%2FJniqGfQuWor4qrUtMzvRJezoJyM0vmjGlh3xxe0z93TFxDrt%2BAOHYKLztz3G5gf0%2F2L32TWOiv4LAVeptzBqfkc%3D"}]}
-Server: cloudflare
-CF-RAY: 98d9c96119ed633d-LHR
-alt-svc: h3=":443"; ma=86400
-
-{
-    "id": 21,
-    "title": "Ceramic Coffee Mug",
-    "price": 9.75,
-    "description": "Kitchenware",
-    "image": "Stylish ceramic mug with a matte finish, ideal for hot beverages.",
-    "category": "http://example.com/images/mug.jpg"
-}
-Request method:	DELETE
-Request URI:	https://fakestoreapi.com/products/21
-Proxy:			<none>
-Request params:	<none>
-Query params:	<none>
-Form params:	<none>
-Path params:	id=21
-Headers:		Accept=*/*
-Cookies:		<none>
-Multiparts:		<none>
-Body:			<none>
-HTTP/1.1 200 OK
-Date: Sun, 12 Oct 2025 21:45:51 GMT
-Content-Type: application/json; charset=utf-8
-Transfer-Encoding: chunked
-Connection: keep-alive
-access-control-allow-origin: *
-x-powered-by: Express
-cf-cache-status: DYNAMIC
-Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=IcOPJ5OXpLXfjWrQNJASzfWFDyjD24I%2BpKtzXGw5VvpGmVthkrvUIuFux7w5a7klqpM9NujjKc6AMjLR774N8g5tr%2FjbWfPsUMfCusyj%2BCw%3D"}]}
-Content-Encoding: gzip
-Server: cloudflare
-CF-RAY: 98d9c9619b3c06aa-LHR
-alt-svc: h3=":443"; ma=86400
