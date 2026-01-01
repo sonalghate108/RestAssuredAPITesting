@@ -5,16 +5,13 @@
 		<listener class-name="utilities.ExtentReporter"></listener>
 	</listeners>
 		
-  <test name="Product Test">
+   
+  <test name="Petstore Test">
     <classes>
-      <class name="testcases.ProductDataDrivenTest"/>
-      <class name="testcases.ProductTest"/>
-    </classes>
-  </test> 
-  <test name="User Test">
-    <classes>
-      <class name="testcases.UserTest"/>
-      <class name="testcases.CartTest"/>	
+      <class name="testcases.UserTestCases"/>
+      <class name="testcases.StoreTestCases"/>
+      <class name="testcases.UserDataDrivenTestCases"/>
+      <class name="testcases.PetTestCases"/>	
     </classes>
   </test> 
   

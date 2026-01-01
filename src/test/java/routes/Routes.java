@@ -2,32 +2,35 @@ package routes;
 
 public class Routes {
 	
-	public static final String BASE_URI ="https://fakestoreapi.com";
+	public static final String BASE_URI ="https://petstore.swagger.io/v2";
 	
-	//Products Endpoints
-	public static final String GET_ALL_PRODUCTS="/products";
-	public static final String Add_NEW_PRODUCT="/products";
-	public static final String GET_A_PRODUCT="/products/{id}";
-	public static final String UPDATE_PRODUCT="/products/{id}";
-	public static final String DELETE_PRODUCTS="/products/{id}";
+	//User Endpoints
+	public static final String CREATE_USER="/user";
+	public static final String GET_USER_BY_NAME="/user/{username}";
+	public static final String UPDATE_USER_BY_NAME="/user/{username}";
+	public static final String DELETE_USER_BY_NAME="/user/{username}";
+	public static final String GET_USER_BY_INCORRECTNAME="/user/{username}";
+	public static final String DELETE_USER_BY_INCORRECTNAME="/user/{username}";
+	//public static final String
+	//public static final String
 	
-    //Users Endpoints
-    public static final String GET_ALL_USERS = "/users";
-    public static final String GET_USER_BY_ID = "/users/{id}";
-    public static final String GET_USERS_WITH_LIMIT = "/users?limit={limit}";
-    public static final String CREATE_USER = "/users";
-    public static final String UPDATE_USER = "/users/{id}";
-    public static final String DELETE_USER = "/users/{id}";
-    
-    //Cart Endpoints
-    
-    public static final String GET_ALL_CARTS = "/carts";
-    public static final String GET_CART_BY_ID = "/carts/{id}";
-    public static final String GET_CARTS_BY_DATE_RANGE = "/carts?startdate={startdate}&enddate={enddate}";
-    public static final String GET_USER_CART = "/carts/user/{userId}";
-    public static final String GET_CARTS_WITH_LIMIT = "/carts?limit={limit}";
-    public static final String CREATE_CART = "/carts";
-    public static final String UPDATE_CART = "/carts/{id}";
-    public static final String DELETE_CART = "/carts/{id}";
+	//Store Endpoints
+	
+	public static final String CREATE_ORDER="/store/order";
+	public static final String GET_ORDER_BY_ID="/store/order/{id}";
+	public static final String DELETE_ORDER_BY_ID="/store/order/{id}";
+	public static final String GET_INVENTORY ="/store/inventory";
+	
+	
+	//Pet Endpoints
+	public static final String ADD_NEW_PET="/pet";
+	public static final String UPDATE_NEW_PET="/pet";
+	public static final String GET_PET_BY_STATUS="/pet/findByStatus?status={status}";
+	public static final String GET_PET_BY_ID="/pet/{id}";
+	public static final String DELETE_PET_BY_ID="/pet/{id}";
+	public static final String UPDATE_PET_BY_FORM_DATA="/pet/{id}";
+	public static final String UPLOAD_IMAGE_BY_ID="/pet/{id}/uploadImage";
+	
+	
 	
 }

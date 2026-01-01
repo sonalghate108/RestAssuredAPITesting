@@ -1,53 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
-<suite thread-count="2" parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
-  <listeners>
-    <listener class-name="utilities.ExtentReporter"/>
-  </listeners>
-  <test thread-count="2" parallel="tests" name="Product Test(failed)">
+<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="testcases.ProductTest">
+      <class name="testcases.UserTestCases">
         <methods>
-          <include name="testAddNewProduct"/>
-          <include name="testProductById"/>
-          <include name="setup"/>
-          <include name="testDeleteProduct"/>
-          <include name="testUpdateProduct"/>
-          <include name="testGetAllProducts"/>
-        </methods>
-      </class> <!-- testcases.ProductTest -->
-      <class name="testcases.ProductDataDrivenTest">
-        <methods>
-          <include name="setup"/>
-          <include name="testAddNewProduct" invocation-numbers="0 1 2 3 4"/>
-        </methods>
-      </class> <!-- testcases.ProductDataDrivenTest -->
-    </classes>
-  </test> <!-- Product Test(failed) -->
-  <test thread-count="2" parallel="tests" name="User Test(failed)">
-    <classes>
-      <class name="testcases.UserTest">
-        <methods>
-          <include name="setup"/>
-          <include name="testGetLimitedUsers"/>
-          <include name="testUpdateUser"/>
-          <include name="testCreateNewUser"/>
-          <include name="testGetAllUsers"/>
           <include name="testDeleteUser"/>
-          <include name="testGetUserById"/>
-        </methods>
-      </class> <!-- testcases.UserTest -->
-    </classes>
-  </test> <!-- User Test(failed) -->
-  <test thread-count="2" parallel="tests" name="Cart Test(failed)">
-    <classes>
-      <class name="testcases.CartTest">
-        <methods>
           <include name="setup"/>
-          <include name="testCreateCart"/>
-          <include name="testDeleteCart"/>
+          <include name="testUpdateUser"/>
+          <include name="testGetUserByIncorrectName"/>
+          <include name="testGetUserByName"/>
+          <include name="testDeleteUserByIncorrectName"/>
+          <include name="testCreateNewUser"/>
         </methods>
-      </class> <!-- testcases.CartTest -->
+      </class> <!-- testcases.UserTestCases -->
     </classes>
-  </test> <!-- Cart Test(failed) -->
-</suite> <!-- Failed suite [Suite] -->
+  </test> <!-- Default test(failed) -->
+</suite> <!-- Failed suite [Default suite] -->

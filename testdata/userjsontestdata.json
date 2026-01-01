@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "username": "john123",
+    "firstName": "John",
+    "lastName": "Doe",
+    "email": "john@example.com",
+    "password": "pass123",
+    "phone": "111-111-1111",
+    "userStatus": 1
+  },
+  {
+    "id": 2,
+    "username": "jane456",
+    "firstName": "Jane",
+    "lastName": "Smith",
+    "email": "jane@example.com",
+    "password": "pass456",
+    "phone": "222-222-2222",
+    "userStatus": 1
+  },
+  {
+    "id": 3,
+    "username": "mike789",
+    "firstName": "Mike",
+    "lastName": "Brown",
+    "email": "mike@example.com",
+    "password": "pass789",
+    "phone": "333-333-3333",
+    "userStatus": 0
+  },
+  {
+    "id": 4,
+    "username": "sara999",
+    "firstName": "Sara",
+    "lastName": "Wilson",
+    "email": "sara@example.com",
+    "password": "pass999",
+    "phone": "444-444-4444",
+    "userStatus": 2
+  }
+]

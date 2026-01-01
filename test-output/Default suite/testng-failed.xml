@@ -3,12 +3,17 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="testcases.CartTest">
+      <class name="testcases.UserTestCases">
         <methods>
+          <include name="testDeleteUser"/>
           <include name="setup"/>
-          <include name="testUpdateCart"/>
+          <include name="testUpdateUser"/>
+          <include name="testGetUserByIncorrectName"/>
+          <include name="testGetUserByName"/>
+          <include name="testDeleteUserByIncorrectName"/>
+          <include name="testCreateNewUser"/>
         </methods>
-      </class> <!-- testcases.CartTest -->
+      </class> <!-- testcases.UserTestCases -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

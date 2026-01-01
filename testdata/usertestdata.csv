@@ -1,0 +1,5 @@
+id,username,firstName,lastName,email,password,phone,userStatus
+100,Mili,M,Castle,john@example.com,pasword,12345,1
+101,John,J,Bridge,john@example.com,pasword,12345,0
+102,Mark,MK,Place,john@example.com,pasword,12345,1
+103,Olivia,O,River,john@example.com,pasword,12345,0

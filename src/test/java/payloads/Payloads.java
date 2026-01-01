@@ -1,71 +1,94 @@
 package payloads;
 
 import java.util.ArrayList;
-import java.util.Date;
 import java.util.List;
 import java.util.Random;
-
 import com.github.javafaker.Faker;
-
-import pojo.Address;
-import pojo.Cart;
-import pojo.CartProduct;
-import pojo.GeoLocation;
-import pojo.Name;
-import pojo.Product;
-import pojo.User;
+import pojo.Category;
+import pojo.Pet;
+import pojo.Store1;
+import pojo.Tag;
+import pojo.User1;
 
 public class Payloads {
 	private static final Faker faker = new Faker();
-	private static final String categories[] = {"Electronics","Health","Fashion","Education"};
+	private static final String statuses[] = {"unavailable","pending","available"};
 	private static Random rdnm = new Random();
-	//Product
-	public static Product ProductPayload(){
-		String name = faker.commerce().productName();
-		Double price = Double.parseDouble(faker.commerce().price());
-		String description = faker.lorem().sentence();	
-		String imageURL = "http://example.com";
-		String category = categories[rdnm.nextInt(3)];
-		return new Product (name,price,description,imageURL,category);
-	}
 	
-	//user
-	public static User UserPayload(){
+	
+	//Payload for User1
+	
+	public static User1 UserPayload1(){
+		int id = rdnm.nextInt(1, 60);
+		String username = faker.name().username();
 		String firstname = faker.name().firstName();
 		String lastname = faker.name().lastName();
-		Name name = new Name(firstname,lastname);
-		
-		String lat = faker.address().latitude();
-		String lng = faker.address().longitude();
-		
-		GeoLocation geolocation = new GeoLocation(lat,lng);
-		String city = faker.address().city();
-		String street = faker.address().streetName();
-		int number = rdnm.nextInt(100);
-		String zipcode = faker.address().zipCode();
-		
-		Address address = new Address(city,street,number,zipcode,geolocation);
-		
 		String email = faker.internet().emailAddress();
-		String username = faker.name().username();
 		String password = faker.internet().password();
 		String phonenumber = faker.phoneNumber().cellPhone();
+		int userstatus = rdnm.nextInt(10);
 		
-		User user = new User(email,username,password,name,address,phonenumber);
+		User1 user1 = new User1(id, username,firstname,lastname,email,password,phonenumber,userstatus);
 		
-		return user;
+		return user1;
+	}
+	//Payload For User List
+	public static List<User1> UserListPayload(){
+		List<User1> users = new ArrayList<>();
+
+		users.add(new User1(1, "john", "John", "Doe", "john@example.com","pasword","12345", 1));
+		users.add(new User1(2, "jane", "Jane", "Smith", "jane@example.com", "pasword","67890", 1));
+		
+		return users;
+	}
+	//Payload For User Array
+	
+	public static User1[] UserArrayPayload() {
+	    User1[] users = {
+	        new User1(1, "john123", "John", "Doe", "john@example.com", "pass123", "111-111-1111", 1),
+	        new User1(2, "jane456", "Jane", "Smith", "jane@example.com", "pass456", "222-222-2222", 1),
+	        new User1(3, "mike789", "Mike", "Brown", "mike@example.com", "pass789", "333-333-3333", 0)
+	    };
+
+	    return users;
 	}
 	
-	//cart
-	public static Cart cartPayload(int userid)
-	{
-		List<CartProduct> product = new ArrayList<>();
+	//Payload for Store
+	
+	public static Store1 StorePayload(){
+		int id = rdnm.nextInt(1, 60);
+		int petid = rdnm.nextInt(10);
+		int quantity = rdnm.nextInt(100);
+		String shipdate =  "2019-04-29T07:06:38.620+0000";
+		String status= statuses[rdnm.nextInt(2)];
+		Boolean complete = rdnm.nextBoolean();
 		
-		int productid = rdnm.nextInt(100);
-		int quantity = rdnm.nextInt(10);
-		product.add(new CartProduct(productid,quantity));
+		Store1 store = new Store1(id,petid,quantity,shipdate,status,complete);
 		
-		return new Cart(userid,new Date(),product);
+		return store;
 	}
+	
+	//Payload for Pet
+	
+	public static Pet PetPayload(){
+		int id = rdnm.nextInt(1, 60);
+	
+		String name= faker.name().name();
+		String status= statuses[rdnm.nextInt(2)];
+		int categoryid = rdnm.nextInt(1, 60);
+		String categoryname = faker.animal().name();
+		Category category = new Category(categoryid,categoryname);
+		List<Tag> tag = new ArrayList<Tag>();
+		tag.add(new Tag(rdnm.nextInt(1, 60), faker.animal().name()));
+		tag.add(new Tag(rdnm.nextInt(1, 60), faker.animal().name()));
+		List<String> photourls = new ArrayList<>();
+		photourls.add(faker.internet().url());
+		photourls.add(faker.internet().url());
+		photourls.add(faker.internet().url());
+		Pet pet = new Pet(id,category,name,photourls,tag,status);
+						
+		return pet;
+	}
+	
 	
 }

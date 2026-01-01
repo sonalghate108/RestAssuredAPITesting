@@ -1,0 +1,1 @@
+{"uuid":"25ed2b61-28fc-44f2-8427-6d23560f20bd","name":"testcases.PetTestCases","children":["8d0898f4-3ac2-4f2b-b8e3-bc14e85b9873"],"befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1767278556990,"stop":1767278557201}],"afters":[],"start":1767278556976,"stop":1767278559007}

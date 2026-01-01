@@ -46,7 +46,7 @@ public class ExtentReporter implements ITestListener {
             sparkReporter = new ExtentSparkReporter(reportPath);
             sparkReporter.config().setDocumentTitle("API Automation Test Report");
             sparkReporter.config().setReportName("API Test Execution Summary");
-            sparkReporter.config().setTheme(Theme.STANDARD);
+            sparkReporter.config().setTheme(Theme.DARK);
 
             // Initialize ExtentReports and attach the reporter
             extent = new ExtentReports();
